@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<style type="text/css">
+			* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.header {
+    background-color: #f7faf8;
+    padding: 15px 25px;
+    text-align: right;
+}
+
+.underline {
+    text-decoration: underline;
+    font-size: 18px;
+    color: #e74c3c;
+    font-weight: 600;
+    margin: 0;
+}
+
+.Detail {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.Btn {
+    background-color: #5a9c70;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.Btn:hover {
+    background-color: #4a8c60;
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 400px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+select {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 400px;
+}
+
+label {
+    display: inline-block;
+    margin-right: 15px;
+}
+			
+
+</style>
+</head>
+<body>
+	<div class="header">
+	<p class="underline">Student Registration Form</p>
+	</div>
+	<div class="Detail">
+	<form action="process.jsp" method="post" name="username">
+	First Name : <input name="fname" type="text" required/><br/>
+    Last Name : <input name="lname" type="text" required/><br/>
+	Email : <input name="email" type="email" required/><br/>
+	Mobile : <input name="mobile" type="number" required/><br/>
+	Gender : <label><input type="radio" name="gender" Value="Male" required/>Male</label>
+			 <label><input type="radio" name="gender" Value="Female"/>Female</label><br>
+	Date Of Birth : <input type="date" name="dob" required/><br>
+	Address : <input name="address" type="text" required/><br/>
+	City : <input name="city" type="text" required/><br/>
+	AreaPIN : <input name="pin" type="text" required/><br/>
+	State : <input name="state" type="text" required/><br/>
+	Qualification : <select name="qualification" required>
+		<option value="" >Select Qualification</option>
+		<option value="High School">High School</option>
+		<option value="Bachlor's Degree">Bachlor's Degree</option>
+		<option value="Master's Degree">Master's Degree</option>
+		<option value="PHD">PHD</option>
+	</select><br/>
+	Specialization : <label ><input type="checkbox" Value="Computer Science" name="specialization"/>Computer Science</label><br/>
+					 <label ><input type="checkbox" Value="Information Technology" name="specialization"/>Information Technology</label><br/>
+					 <label ><input type="checkbox" Value="Computer Architecture"name="specialization" />Computer Architecture</label><br/>
+					 <label ><input type="checkbox" Value="Tele Communication" name="specialization"/>Tele Communication</label><br/>
+	Password : <input name="password" type="password" required/><br/>
+	<input class="Btn" type="submit" value="Registered"/>
+	</form>
+	</div>
+
+</body>
+</html>
